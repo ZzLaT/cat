@@ -1,0 +1,22 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs and env
+*.log
+.env
+.env.*
+
+# Node / Python common outputs
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+
+# Local Codex metadata and nested repos
+.codex/
